@@ -1,8 +1,38 @@
-# git-test
+# scRNAseq-system-immunology-demo-学号
 
-这是一个测试仓库。
+## Project overview
+This repository contains R scripts for a basic scRNA-seq analysis workflow using Seurat.
 
-## 说明
+The project is designed for medical omics and systems immunology research, especially for immune cell heterogeneity analysis, quality control, clustering and marker gene visualization.
 
-- 初始化日期:2026-12-21
-- 用途:Git 初始化与 GitHub 推送测试
+## Research field
+Medical omics and systems immunology.
+
+## Analysis workflow
+This demo contains two R scripts:
+
+1. `01_create_seurat_object.R`
+Load 10X Genomics scRNA-seq data and create a Seurat object.
+
+2. `02_qc_cluster_marker.R`
+Perform quality control, normalization, dimensional reduction, clustering, UMAP visualization, marker gene analysis and immune marker visualization.
+
+## Directory structure
+```text
+scRNAseq-system-immunology-demo-学号/
+├── README.md
+├── .gitignore
+├── scripts/
+│   ├── 01_create_seurat_object.R
+│   └── 02_qc_cluster_marker.R
+├── data/
+│   ├── raw/
+│   └── metadata/
+├── results/
+│   ├── objects/
+│   └── tables/
+├── figures/
+│   └── figure1/
+└── docs/
+    └── analysis_notes.md
+    ```
